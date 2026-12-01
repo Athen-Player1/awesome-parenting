@@ -94,6 +94,7 @@ Welcome to the Parenting Resources Awesome List! Discover a curated collection o
 - [Reddit - Parenting](https://www.reddit.com/r/Parenting/) - The Parenting Subreddit, the wiki and recommended reading are useful here.
 - [Free Parenting Tools](https://twiggly.app/tools/) - Free, no-signup web tools for chores, rewards, and age-readiness. Printable.
 - [Name Awesome](https://nameawesome.com/) - Baby name explorer with U.S. popularity trends since 1880, name meanings and origins, and lists such as unisex and vintage comeback names.
+- [BabyNameScore](https://www.babynamescore.com/) - Baby name reports with meaning, origin and U.S. popularity history from Social Security data, plus side-by-side name comparisons and a 2027 rising-names forecast.
 - [Printable Baby Celebration Games](https://chinesegenderpredictor.net/gender-reveal-games/) - Five free activities for baby showers and gender reveals, with original A4 and US Letter PDFs and host instructions. PDFs are for personal, noncommercial use; no sign-up required.
 - [Subskills](https://subskills.xyz/) - Free sports technique videos sorted by sport, sub-skill and level.
 
