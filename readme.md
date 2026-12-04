@@ -58,6 +58,7 @@ Welcome to the Parenting Resources Awesome List! Discover a curated collection o
 ### Family Planning & Organization
 - [Family Trip Planner](https://ordinarymantrying.com/tools/family-schedule.html) - Free browser-based itinerary planner for family trips. Add members, build day-by-day schedules with time slots and photos, then save as image or print. No login, no data stored — everything stays in your browser.
 - [School Closed / Childcare Canceled — One-Day Decision Sheet](https://parentresetco.com/pages/school-closed-childcare-canceled-decision-sheet) - Free, no-signup sheet for recording confirmed care, the next care call, a work update, and a fallback plan for one disrupted day.
+- [PrepSheet Week Builder](https://steffanbloem2024-ship-it.github.io/printable-weekly-meal-prep-planner-pdfs/planner.html) - Free browser tool for planning a week of family dinners: pick five (or type in your own with their ingredients) and it builds an aisle-sorted grocery list and a Sunday prep list to print. No signup or email; your own dinners are saved only in your browser.
 
 ## Courses for Parents
 
