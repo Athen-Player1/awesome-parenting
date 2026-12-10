@@ -79,6 +79,7 @@ Welcome to the Parenting Resources Awesome List! Discover a curated collection o
 - [Paediatric First Aid](https://alison.com/course/paediatric-first-aid?gclid=Cj0KCQjwoeemBhCfARIsADR2QCtbwhhwgSVfHfp8LaJ91m1Rln3Jkn0yqGRVGVjJPAC-Ad8rI0T4T8QaAruUEALw_wcB) - Free Course on giving first aid to infants and kids.
 - [YoungMinds Anxiety Guide](https://www.youngminds.org.uk/parent/parents-a-z-mental-health-guide/anxiety/) - Free guide for parents on childhood anxiety.
 - [Growo](https://usegrowo.com/calculators) - Free WHO and CDC growth percentile calculators for babies and children, with corrected age for preterm babies and mid-parental height. No sign-up needed.
+- [BeCues Growth Percentile Calculator](https://becues.app/tools/baby-growth-percentile/) - WHO weight, length and head circumference percentiles from birth to 24 months, with tables by month. No sign-up needed.
 - [Recall Kitchen](https://recallkitchen.com/) - Free tool to search government recall notices (CPSC, FDA, USDA FSIS, NHTSA, Health Canada) by keyword, UPC, product name, make and model, or photo (beta), and save what you own to see new matches.
 
 ## General Resources
@@ -86,6 +87,7 @@ Welcome to the Parenting Resources Awesome List! Discover a curated collection o
 ### Baby Care Apps
 
 - [BabyZone](https://apps.apple.com/app/id6752122642) - iPhone feeding, sleep and diaper logs. Free for one baby with ads; optional Premium for family sharing.
+- [BeCues](https://becues.app) - Baby tracker for iPhone and Android that learns a baby's rhythm from logged feeds and sleep, then shows the likely next nap and feed with the reason. No account needed.
 
 ### Useful Sites
 - [Free Midwife chat](https://lansinoh.co.uk/pages/live-midwife-chat) - A free chat with accredited Midwives in the UK.
@@ -96,6 +98,7 @@ Welcome to the Parenting Resources Awesome List! Discover a curated collection o
 - [Name Awesome](https://nameawesome.com/) - Baby name explorer with U.S. popularity trends since 1880, name meanings and origins, and lists such as unisex and vintage comeback names.
 - [Printable Baby Celebration Games](https://chinesegenderpredictor.net/gender-reveal-games/) - Five free activities for baby showers and gender reveals, with original A4 and US Letter PDFs and host instructions. PDFs are for personal, noncommercial use; no sign-up required.
 - [Subskills](https://subskills.xyz/) - Free sports technique videos sorted by sport, sub-skill and level.
+- [BeCues Wake Window Calculator](https://becues.app/tools/nap-time-calculator/) - Shows when a baby's next nap is likely from their age and wake-up time, with wake windows by age. No sign-up needed.
 
 ### Platforms
 - [parenting.stackexchange.com](https://parenting.stackexchange.com/)
