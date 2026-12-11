@@ -54,6 +54,7 @@ Welcome to the Parenting Resources Awesome List! Discover a curated collection o
 
 ### Resilience & Social-Emotional Learning
 - [AQ Kids — Resilience Quiz](https://ordinarymantrying.com/tools/aq-kids/) - Free quiz that helps parents assess their child's resilience (AQ). Generates a personalized PDF report with a parent's letter. No sign-up needed.
+- [Pause & Say](https://pauseandsay.com/) - Free web app for parents of 2 to 7 year olds: describe a hard moment and get short, ready-to-say words and what to do next.
 
 ### Family Planning & Organization
 - [Family Trip Planner](https://ordinarymantrying.com/tools/family-schedule.html) - Free browser-based itinerary planner for family trips. Add members, build day-by-day schedules with time slots and photos, then save as image or print. No login, no data stored — everything stays in your browser.
