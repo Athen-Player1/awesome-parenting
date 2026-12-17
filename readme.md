@@ -48,6 +48,7 @@ Welcome to the Parenting Resources Awesome List! Discover a curated collection o
 - [Coloring Pages Story](https://coloringpagestory.com/) - Free printable beginner coloring and drawing activities for families.
 - [Super Easy Coloring](https://supereasycoloring.com/) - Free printable toddler coloring pages (ages 2-5) with thick lines and big shapes in US Letter and A4 PDF, plus a browser-based custom name coloring page maker with no sign-up.
 - [WowColoring](https://wowcoloring.com/) - Free printable coloring pages for kids and adults, with 2,000+ PDF sheets across 50+ themes like animals, mandalas, and holidays.
+- [coloriage-ia.fr](https://coloriage-ia.fr/) - Free printable A4 PDF coloring pages for children aged 3 to 12, sorted by theme and age, plus a tool that writes a child's first name as letters to color (French).
 
 ### Educational Games
 - [Awsome Educational Games](https://github.com/yrgo/awesome-educational-games#readme) - Awesome list of educational games.
