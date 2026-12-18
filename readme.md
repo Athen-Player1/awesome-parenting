@@ -100,6 +100,7 @@ Welcome to the Parenting Resources Awesome List! Discover a curated collection o
 - [Name Awesome](https://nameawesome.com/) - Baby name explorer with U.S. popularity trends since 1880, name meanings and origins, and lists such as unisex and vintage comeback names.
 - [Printable Baby Celebration Games](https://chinesegenderpredictor.net/gender-reveal-games/) - Five free activities for baby showers and gender reveals, with original A4 and US Letter PDFs and host instructions. PDFs are for personal, noncommercial use; no sign-up required.
 - [Subskills](https://subskills.xyz/) - Free sports technique videos sorted by sport, sub-skill and level.
+- [BabyWish](https://babywish.app/) - Free baby registry with gifts from any store. Share one link, guests reserve without an account, and group gifts come with no fee. In 9 languages.
 
 ### Platforms
 - [parenting.stackexchange.com](https://parenting.stackexchange.com/)
