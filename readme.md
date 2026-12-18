@@ -37,6 +37,9 @@ Welcome to the Parenting Resources Awesome List! Discover a curated collection o
 - [NatGeo Kids](https://kids.nationalgeographic.com/) - National Geographic for kids.
 - [Mini Golf STEM Activity](https://minigolfspots.com/blog/mini-golf-stem-activity) - Free guide for designing, building and testing a cardboard mini-golf course, with measurements and redesign.
 
+### Early Literacy
+- [Name Tracing](https://nametracing.org/) - Free printable, customizable name tracing worksheets for early writing practice; export as PDF or PNG.
+
 ### Coding / Computer Science
 - [Typing Club](https://www.typingclub.com/) -  Free typing lessons for kids.
 - [Scratch JR](https://www.scratchjr.org/) -  Coding lessons for ages 5-7.
