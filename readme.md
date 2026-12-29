@@ -28,6 +28,7 @@ Welcome to the Parenting Resources Awesome List! Discover a curated collection o
 - [KidsHealth](https://kidshealth.org/en/parents/net-safety.html#:~:text=Never%20post%20or%20trade%20personal,parent%20approval%20and%2For%20supervision,) - Great read with some great guidelines for staying safe and involved.
 - [NSPCC](https://www.nspcc.org.uk/keeping-children-safe/online-safety/talking-child-online-safety/) - How to talk about online safety, also includes a list of safety resources in English and Welsh.
 - [LEGO Build and Talk](https://www.lego.com/en-gb/sustainability/children/buildandtalk?locale=en-gb&age-gate=grown_up&consent-modal=show) - Using LEGO to open discussion on online safety.
+- [AI Toy Check](https://www.aitoycheck.com/) - What independent tests found in 24 talking AI toys, what they record, their parental controls and recalls, each with its source.
 ## Education
 ### Electronics
 - [Electronics For Kids](https://archive.org/download/electronics-for-kids.-play-with-simple-circuits-and-experiment-with-electricity-pdfdrive/Electronics%20for%20Kids.%20%20Play%20with%20Simple%20Circuits%20and%20Experiment%20with%20Electricity%21%20%28%20PDFDrive%20%29.pdf) - PDF with some cool easy projects to get started.
