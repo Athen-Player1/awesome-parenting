@@ -36,6 +36,7 @@ Welcome to the Parenting Resources Awesome List! Discover a curated collection o
 - [Engineer4Free](https://www.engineer4free.com/) - 500 Free Engineering Lessons.
 - [NatGeo Kids](https://kids.nationalgeographic.com/) - National Geographic for kids.
 - [Mini Golf STEM Activity](https://minigolfspots.com/blog/mini-golf-stem-activity) - Free guide for designing, building and testing a cardboard mini-golf course, with measurements and redesign.
+- [BrickBot Study Archive](https://sivochka.com/lego-catalog/en/) - Free catalog of 582 PDF building guides for the LEGO Education WeDo 2.0 robotics set, sorted by theme, most with a block program. No sign-up. You need the set itself.
 
 ### Coding / Computer Science
 - [Typing Club](https://www.typingclub.com/) -  Free typing lessons for kids.
