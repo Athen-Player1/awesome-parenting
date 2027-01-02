@@ -62,6 +62,7 @@ Welcome to the Parenting Resources Awesome List! Discover a curated collection o
 - [Family Trip Planner](https://ordinarymantrying.com/tools/family-schedule.html) - Free browser-based itinerary planner for family trips. Add members, build day-by-day schedules with time slots and photos, then save as image or print. No login, no data stored — everything stays in your browser.
 - [School Closed / Childcare Canceled — One-Day Decision Sheet](https://parentresetco.com/pages/school-closed-childcare-canceled-decision-sheet) - Free, no-signup sheet for recording confirmed care, the next care call, a work update, and a fallback plan for one disrupted day.
 - [PrepSheet Week Builder](https://steffanbloem2024-ship-it.github.io/printable-weekly-meal-prep-planner-pdfs/planner.html) - Free browser tool for planning a week of family dinners: pick five (or type in your own with their ingredients) and it builds an aisle-sorted grocery list and a Sunday prep list to print. No signup or email; your own dinners are saved only in your browser.
+- [SureBo P1 Planner](https://surebo-p1.pages.dev/) - Free, no-signup planner for Primary 1 registration in Singapore: shows your phase and does the ballot arithmetic under the 2027 rules, in English and Chinese. Not an MOE site.
 
 ## Courses for Parents
 
